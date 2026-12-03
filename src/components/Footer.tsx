@@ -10,6 +10,7 @@ const navigation = [
   { label: "처음 오신 분께", href: "/first-visit" },
   { label: "일하는 방식", href: "/working-style" },
   { label: "업무 분야", href: "/practice" },
+  { label: "해결사례", href: "/cases" },
   { label: "상담 안내", href: "/consultation" },
   { label: "법률 실무 노트", href: "/note" },
   { label: "오시는 길", href: "/location" },
